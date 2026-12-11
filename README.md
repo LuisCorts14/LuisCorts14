@@ -12,7 +12,7 @@ Construyo aplicaciones de punta a punta: diseño la base de datos, desarrollo la
 | --- | --- | --- |
 | **[FinanzApp](https://github.com/LuisCorts14/FinanzApp)** · [demo](https://finanzapp-web-rust.vercel.app) | App de finanzas personales para Chile: cuentas, presupuestos, metas de ahorro y plan para salir de deudas. 105 tests y CI. | FastAPI, PostgreSQL, React, TypeScript |
 | **[Matte Propiedades](https://propiedadesmatte.cl)** | Sitio de una corredora de propiedades, en producción para un cliente real. Código privado. | Next.js, Sanity CMS, Vercel |
-| **[MINDSPORT](https://github.com/LuisCorts14/MINDSPORT)** | Proyecto de título: plataforma de psicología deportiva con tests validados para futbolistas jóvenes. | Spring Boot, MongoDB, React |
+| **MINDSPORT** | Proyecto de título: plataforma de psicología deportiva para fútbol formativo, con tests validados, chequeos de bienestar y panel para entrenadores. Código privado. | Spring Boot, MongoDB, React |
 | **Agente Buscador de Prácticas** | Práctica profesional: migración de Google Sheets a PostgreSQL, n8n y Docker. Código de la universidad. | n8n, PostgreSQL, Docker |
 
 ## Tecnologías
